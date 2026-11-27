@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stm-calibration"
+version = "0.1.0"
+description = "Desktop viewer and calibration tool for Nanonis SXM scans"
+readme = "README.md"
+requires-python = ">=3.14"
+
+[project.gui-scripts]
+stm-calibration = "stm_calibration.ui.viewer:main"
+
+[tool.setuptools.packages.find]
+include = ["stm_calibration", "stm_calibration.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+stm_calibration = ["assets/*.png"]
